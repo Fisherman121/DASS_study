@@ -1,0 +1,35 @@
+# OS / IDE
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# Legacy or heavy directories (excluded from repo)
+Analysis2/
+Features/
+graphxai/
+mealpy/
+RESULTS/KF/
+RESULTS/TP/
+
+# Archives & large binaries
+*.zip
+*.7z
+*.rar
+Delivery.zip
+DATASET/archive (1).zip
+
+# Spreadsheets and large datasets (optional to version)
+*.xlsx
+Students  Data for -Mental well-being Prediction-model (Responses).xlsx
+DASS_scores_and_categories.xlsx
+
+# Legacy scripts no longer used
+Main_Analysis.py
+main.py
+models.py
+run.ps1
+
+# Python envs
+.venv*/
+venv/
